@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+html, body, #app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #05070d;
+  color: #e8edf5;
+  font-family: Inter, system-ui, sans-serif;
+}
+canvas {
+  display: block;
+}
+#interface {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.panel {
+  position: absolute;
+  padding: 12px 15px;
+  border: 1px solid #a8c9e02b;
+  border-radius: 5px;
+  background: #07101bd1;
+  box-shadow: 0 8px 30px #0005;
+  backdrop-filter: blur(12px);
+}
+#identity {
+  top: 20px;
+  left: 20px;
+  min-width: 230px;
+}
+#game-title {
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: .2em;
+}
+#location {
+  margin-top: 6px;
+  color: #8da9bd;
+  font-size: 11px;
+  letter-spacing: .1em;
+}
+#telemetry {
+  top: 20px;
+  right: 20px;
+  min-width: 190px;
+  text-align: right;
+  color: #b6c9d8;
+  font-size: 11px;
+  line-height: 1.8;
+  letter-spacing: .08em;
+}
+#objective {
+  left: 20px;
+  bottom: 20px;
+  max-width: 360px;
+}
+#objective-label {
+  color: #86a9c1;
+  font-size: 10px;
+  letter-spacing: .18em;
+}
+#objective-text {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+#prompt {
+  position: absolute;
+  left: 50%;
+  bottom: 12%;
+  transform: translateX(-50%);
+  padding: 9px 14px;
+  border: 1px solid #a8c9e044;
+  border-radius: 4px;
+  background: #07101bd9;
+  color: #e7f1fa;
+  font-size: 12px;
+  letter-spacing: .05em;
+  opacity: 0;
+  transition: opacity .15s;
+}
+#crosshair {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  transform: translate(-50%, -50%);
+  border: 1px solid #d9ecfa;
+  border-radius: 50%;
+  opacity: .7;
+}
+#intro {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at center, #101e2cdd, #03060bf2 70%);
+  pointer-events: auto;
+  transition: opacity .8s;
+}
+#intro-card {
+  width: min(540px, calc(100% - 40px));
+  padding: 34px;
+  border: 1px solid #9bbbd633;
+  background: #07101be8;
+  box-shadow: 0 25px 100px #0009;
+}
+#intro-kicker {
+  color: #88a9bf;
+  font-size: 10px;
+  letter-spacing: .25em;
+}
+#intro h1 {
+  margin: 13px 0 8px;
+  font-size: clamp(25px, 5vw, 42px);
+  font-weight: 500;
+  letter-spacing: .08em;
+}
+#intro p {
+  color: #aab9c7;
+  font-size: 13px;
+  line-height: 1.7;
+}
+#start {
+  margin-top: 18px;
+  padding: 12px 20px;
+  border: 1px solid #a9c8dc77;
+  border-radius: 3px;
+  background: #183147;
+  color: #edf7ff;
+  font: inherit;
+  font-size: 11px;
+  letter-spacing: .14em;
+  cursor: pointer;
+}
+#start:hover {
+  background: #254760;
+}
+#controls {
+  margin-top: 18px;
+  color: #71899d;
+  font-size: 10px;
+  line-height: 1.8;
+  letter-spacing: .06em;
+}
+.hidden {
+  display: none !important;
+}
